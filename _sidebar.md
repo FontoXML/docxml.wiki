@@ -1,9 +1,9 @@
 # [Introduction](https://github.com/fontoxml/docxml/wiki)
 ## Setup
-  - [Deno, or Node](./deno-or-node.md)
-  - [JSX, or not](./jsx-or-not.md)
-  - [Instantiation](./instantiation.md)
-  - [XML, or not](xml-or-not.md)
+  - [[Deno or Node | Deno or Node]]
+  - [[ JSX or Not | JSX or Not]]
+  - [[ Instantiation | Instantiation ]]
+  - [[ XML or Not | XML or Not]]
 ## Examples
   - [[Paragraphs | Paragraphs]]
   - [[Lists | Lists]]
