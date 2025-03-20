@@ -1,10 +1,10 @@
-- [Introduction](Docxml.md)
-- **Setup**
-  - [Deno, or Node](deno-or-node.md)
-  - [JSX, or not](jsx-or-not.md)
-  - [Instantiation](instantiation.md)
+# [Introduction](https://github.com/fontoxml/docxml/wiki)
+## Setup
+  - [Deno, or Node](./deno-or-node.md)
+  - [JSX, or not](./jsx-or-not.md)
+  - [Instantiation](./instantiation.md)
   - [XML, or not](xml-or-not.md)
-- [**Examples**]
+## Examples
   - [Paragraphs](paragraphs.md)
   - [Lists](lists.md)
   - [Hyperlinks](hyperlinks.md)
