@@ -5,12 +5,14 @@
   - [Instantiation](./instantiation.md)
   - [XML, or not](xml-or-not.md)
 ## Examples
-  - [Paragraphs](paragraphs.md)
-  - [Lists](lists.md)
-  - [Hyperlinks](hyperlinks.md)
-  - [Bookmarks](bookmarks.md)
-  - [Images](images.md)
-  - [Tables](tables.md)
-  - [Sections](sections.md)
-  - [Headers/footers](headers-and-footers.md)
-  - [Instruction fields](fields.md)
+  - [[Paragraphs | Paragraphs]]
+  - [[Lists | Lists]]
+  - [[Hyperlinks | Hyperlinks]]
+  - [[ Bookmarks | Bookmarks ]]
+  - [[ Images | Images ]]
+  - [[ Tables | Tables ]]
+  - [[ Sections | Sections ]]
+  - [[Headers and Footers | Headers and Footers]]
+  - [[ Hyperlinks | Hyperlinks ]]
+  - [[ Fields | Fields ]]
+  - [[ Comments | Comments ]]
