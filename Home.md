@@ -132,7 +132,7 @@ yet -- they are not available, but hopefully soon.
 
 - [x] Point comment
 - [x] Range comment
-- [ ] Comment reply
+- [x] Comment reply
 
 **Change tracking:**
 
@@ -144,7 +144,7 @@ yet -- they are not available, but hopefully soon.
 
 Obviously `docxml` is a TypeScript project, which is already very different from how you would normally interact
 with a DOCX document. More meaningfully however, `docxml` is meant to make writing DOCX _easier_ than going straight
-to OOXML. For example;
+to OOXML. For example:
 
 - All sizes are of type `Length`, which means it doesn't matter wether you input them as points, centimeters,
   inches, 1/2, 1/8th or 1/20th points, English Metric Units, and so on.
